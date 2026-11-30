@@ -22,3 +22,9 @@ Halaman detail telah menyediakan carousel tiga slide. Saat foto sekolah sudah ad
 
 ## Data
 Nama, NPSN, kontak, dan foto pejabat yang tersedia dipertahankan dari arsip awal. Detail statistik sekolah yang belum terverifikasi tidak diisi dengan angka rekaan. Tautan resmi sekolah dapat diperbarui jika URL SMP yang benar berbeda dari URL SD.
+
+
+## UMKM Bereng Barigas
+- Halaman baru: `bereng-barigas.html`
+- Menampilkan profil, filosofi logo, mockup ilustratif CSS untuk 3 produk, komposisi, info P-IRT/label Halal yang diberikan, dan tautan pemesanan WhatsApp.
+- Mockup kemasan pada halaman adalah ilustrasi CSS, bukan foto produk final.
